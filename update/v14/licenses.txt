@@ -1,0 +1,97 @@
+# 가져다 쓴 것과 출처
+
+## 자동차 모델: Car Concept (`assets/car.js`)
+- © Darmstadt Graphics Group GmbH, Eric Chadwick. [glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept)
+- 라이선스: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 바꾼 것: 모양을 단순하게 줄이고, 색을 바꾸고, 그림 파일과 로고를 모두 뺐어요.
+
+## 운전자와 반쪽 모델: Microsoft Rocketbox (`assets/driver.js`, `assets/woman.js`)
+- [Microsoft-Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox). 그림 크기를 줄여 담았어요.
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## 손 모델: WebXR generic-hand (`lib/hand.js`)
+- [webxr-input-profiles/assets](https://github.com/immersive-web/webxr-input-profiles/tree/main/packages/assets)
+
+MIT License
+
+Copyright (c) 2019 Amazon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished
+to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice (including the next
+paragraph) shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## 화면: three.js 0.160.0
+- 웹은 jsDelivr에서 불러오고, 앱에는 함께 담아요.
+
+The MIT License
+
+Copyright © 2010-2023 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+- MIT. 저장소에 담지 않고 jsDelivr에서 불러와요. © 2010-2023 three.js authors
+
+## 방식만 참고한 공개 소스 (코드는 새로 썼어요, 모두 MIT)
+- [racing-game](https://github.com/pmndrs/racing-game) © 2021 pmndrs contributors
+- [Randomation Vehicle Physics](https://github.com/JustInvoke/Randomation-Vehicle-Physics) © 2021 Justin Couch
+- [javascript-racer](https://github.com/jakesgordon/javascript-racer) © 2012~2016 Jake Gordon
+
+## 글꼴 (Google Fonts에서 불러와요)
+- Black Han Sans: Copyright 2015 The Black Han Sans Project Authors (https://github.com/zesstype/Black-Han-Sans), SIL Open Font License 1.1 (https://openfontlicense.org)
+- IBM Plex Sans KR: Copyright © 2017 IBM Corp. with Reserved Font Name "Plex", SIL Open Font License 1.1 (https://openfontlicense.org)
+
+## 길과 건물 자리: OpenStreetMap
+- © OpenStreetMap contributors. https://www.openstreetmap.org/copyright
+- 라이선스: Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+- 바꾼 것: 서울의 필요한 길만 추려 80m 조각으로 어림하고, 건물은 큰길가의 자리와 높이만 상자 모양으로 어림했어요. 간추린 자료가 필요하면 만든 사람에게 말씀해 주세요.
