@@ -155,6 +155,7 @@ footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);font-size
 <li><code>android.hardware.microphone</code> is declared <strong>not required (<code>required="false"</code>)</strong>, so the app installs on devices without a microphone.</li>
 <li>Camera, contacts, location, photos, and file permissions are not requested.</li>
 <li><strong>Record card</strong>: only when you press "Save picture" or "Share", the game makes one picture of your game records and puts it in your device's gallery (Pictures/Escape). You choose the app to share it with. This works on Android 10 and later; on Android 8 and 9 the game only says the picture cannot be saved. On the web the picture is saved as a browser download, and "Share" works only where the browser supports sharing. It does not contain your name, it is not sent to the developer, and other photos are not read.</li>
+<li><strong>10-second video</strong>: only when you press "Save 10s video", the game records the replay of your last 10 seconds, with game picture and game sound only, into one video file. It does not contain your name, microphone sound or location. In the app it goes to your device's video folder (Movies/Escape, Android 10 and later); on the web it is saved as a browser download. You choose the app to share it with, and it is not sent to the developer.</li>
 <li>Radio and navigation voices use the device's TTS (Text-to-Speech) feature.</li>
 </ul>
 <h2>8. Children's privacy</h2>
@@ -218,7 +219,7 @@ footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);font-size
 <td>Only technical data needed for the request</td>
 </tr>
 <tr>
-<td>Save or share a record card</td>
+<td>Save or share a record card or a 10-second video</td>
 <td>No permission (only when pressed, Android 10 and later)</td>
 <td>App: saved to the device gallery. Web: saved as a download. Shared only with the app you pick</td>
 </tr>
